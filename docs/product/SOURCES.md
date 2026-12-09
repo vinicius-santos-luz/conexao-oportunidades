@@ -1,0 +1,17 @@
+# Registro de fontes
+
+Consulta editorial em **8 de dezembro de 2026**. A revisão verificou as páginas públicas e suas condições declaradas. A disponibilidade de uma vaga específica e o envio de inscrição ficam com cada fonte.
+
+| Entrada                             | Página consultada                                                                                                        | Condições e prazo                                                                                                                    | Status editorial          |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------- |
+| Qualidade no atendimento ao cliente | [Sebrae](https://loja.sebrae.com.br/qualidade-no-atendimento-ao-cliente-1-372000027109)                                  | Remoto, 3 horas, gratuito; inscrição pela plataforma, que oferece login. Sem prazo público identificado.                             | Consulte a fonte          |
+| Cursos da Escola Virtual            | [Fundação Bradesco](https://www.ev.org.br/FAQ)                                                                           | Portal de cursos gratuitos a distância, mediante cadastro e requisitos por curso. Sem prazo geral; prazos individuais podem existir. | Fluxo contínuo do portal  |
+| Busca de emprego pelo Sine          | [Ministério do Trabalho e Emprego](https://www.gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine) | Serviço público gratuito; seguir os passos da fonte e consultar critérios de cada vaga. Sem prazo geral.                             | Fluxo contínuo do serviço |
+| Vitrine de estágios do Sudeste      | [CIEE](https://portal.ciee.org.br/vitrine_sudeste/)                                                                      | Filtrar por Estágio. Nível de ensino, prazo e modalidade dependem da vaga. Há consulta pública e acesso a área logada.               | Consulte a fonte          |
+| Vitrine Jovem Aprendiz do Sudeste   | [CIEE](https://portal.ciee.org.br/vitrine_sudeste/)                                                                      | Filtrar por Aprendiz. Escolaridade, prazo e condições dependem da vaga. Há consulta pública e acesso a área logada.                  | Consulte a fonte          |
+
+| Bolsas de graduação pelo ProUni | [Ministério da Educação](https://www.gov.br/pt-br/servicos/obter-bolsa-de-estudo-do-prouni) | Inscrição on-line por edição. Bolsas integrais ou parciais. Consulte o edital para datas e condições. | Consulte a fonte |
+| Oficinas de tecnologia do Fab Lab Livre | [Prefeitura de São Paulo](https://prefeitura.sp.gov.br/web/inovacao/w/acesso_a_informacao/349319) | Oficinas gratuitas e presenciais, com inscrições na unidade ou no portal. Prazos por turma. | Consulte a fonte |
+| Mentoria Profissional da Vocação | [Vocação](https://www.vocacao.org.br/para-jovens/mentoria) | Programa gratuito para jovens de 16 a 22 anos. A fonte orienta consultar o calendário. | Consulte a fonte |
+
+A bolsa demonstrativa é fictícia e tem prazo ilustrativo. Para novas entradas, verificar domínio, condições, modalidade, requisitos, prazo e disponibilidade. Registrar a data e atualizar o JSON. Revisar as fontes antes de cada apresentação.
