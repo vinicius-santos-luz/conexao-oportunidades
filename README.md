@@ -1,8 +1,12 @@
 # Conexão Oportunidades
 
+[![CI](https://github.com/vinicius-santos-luz/conexao-oportunidades/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/vinicius-santos-luz/conexao-oportunidades/actions/workflows/ci.yml)
+
 **Tecnologia que aproxima pessoas de oportunidades.**
 
 Projeto acadêmico independente em fase de validação, desenvolvido para Projeto de Extensão I em Sistemas de Informação na Anhanguera, no Programa de Contexto à Comunidade. A apresentação ao Movimento Conexão Favela é uma intenção. A instituição ainda não formalizou parceria.
+
+**Demonstração online:** [conexao-oportunidades.viniciuscruzst.workers.dev](https://conexao-oportunidades.viniciuscruzst.workers.dev/)
 
 ## Produto
 
@@ -61,14 +65,10 @@ Next.js App Router, React, TypeScript estrito, Tailwind CSS e CSS próprio. A ca
 
 ## Limitações e continuidade
 
-A curadoria exige revisão manual. Vitrines e serviços oficiais são portas de entrada, e podem alterar condições ou exigir cadastro próprio. O catálogo inclui um exemplo fictício de bolsa com prazo ilustrativo. A exportação estática pode ser hospedada futuramente em um servidor de arquivos com suporte a rotas por diretório, 404 e headers de segurança.
+A curadoria exige revisão manual. Vitrines e serviços oficiais são portas de entrada, e podem alterar condições ou exigir cadastro próprio. O catálogo inclui um exemplo fictício de bolsa com prazo ilustrativo. A versão online é uma demonstração do MVP. A exportação estática exige hospedagem com suporte a rotas por diretório, página 404 e headers de segurança.
 
 - [Arquitetura](docs/architecture/ARCHITECTURE.md)
 - [Roadmap](docs/product/ROADMAP.md)
 - [Registro de fontes](docs/product/SOURCES.md)
 - [Roteiro de demonstração](docs/academic/DEMONSTRATION_SCRIPT.md)
 - [Relatório técnico](docs/validation/IMPLEMENTATION_REPORT.md)
-
-## Capturas de tela
-
-Espaço reservado para capturas reais da página inicial, catálogo mobile e detalhes, quando forem selecionadas para apresentação.
